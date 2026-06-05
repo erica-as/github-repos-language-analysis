@@ -3,3 +3,4 @@ numpy>=1.25
 requests>=2.31
 streamlit>=1.35
 plotly>=5.20
+python-dotenv>=1.0.0
